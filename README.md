@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 ## Stack
 |  |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0290-word-pattern](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0705-design-hashset](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0706-design-hashmap) |
