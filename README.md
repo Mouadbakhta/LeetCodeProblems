@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
 | [0705-design-hashset](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0706-design-hashmap) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0290-word-pattern) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0409-longest-palindrome) |
+| [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
 | [0705-design-hashset](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0706-design-hashmap) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
+| [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
 ## Two Pointers
 |  |
 | ------- |
@@ -130,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0169-majority-element) |
+| [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -138,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
+| [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
 ## Design
 |  |
 | ------- |
