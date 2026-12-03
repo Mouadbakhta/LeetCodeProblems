@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0409-longest-palindrome) |
 ## Stack
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0409-longest-palindrome) |
 | [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
