@@ -22,22 +22,8 @@ class Solution {
                 }
                 left++;
             }
-            // if (map.get(nums1[i])+1 <= nums2.length - 1){
-
-            // if (nums1[i] < nums2[map.get(nums1[i])+1]){
-            //     result[i] = nums2[map.get(nums1[i])+1] ;
-            // }else{
-            //     result[i] = -1 ;
-            // }
-            // }
         }
         return result ; 
        
     }
-    // private int greater(int n , int m ){
-    //     if (m >= n){
-    //         return m ;
-    //     }
-    //     return -1 ;
-    // }
 }
