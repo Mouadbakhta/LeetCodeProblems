@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0231-power-of-two) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0290-word-pattern) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0036-valid-sudoku) |
 | [0141-linked-list-cycle](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
