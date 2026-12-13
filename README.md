@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0476-number-complement) |
+| [0832-flipping-an-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0868-binary-gap) |
 | [1486-xor-operation-in-an-array](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/1486-xor-operation-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0594-longest-harmonious-subsequence) |
 | [0705-design-hashset](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0706-design-hashmap) |
+| [0832-flipping-an-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0832-flipping-an-image) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Math
 |  |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0048-rotate-image) |
+| [0832-flipping-an-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0832-flipping-an-image) |
 ## String
 |  |
 | ------- |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0202-happy-number) |
+| [0832-flipping-an-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0832-flipping-an-image) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -186,4 +190,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0112-path-sum) |
+## Simulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
