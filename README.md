@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0706-design-hashmap) |
 | [0832-flipping-an-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0832-flipping-an-image) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Math
 |  |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0409-longest-palindrome) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0202-happy-number) |
 | [0832-flipping-an-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0832-flipping-an-image) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
