@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0409-longest-palindrome) |
+| [1844-replace-all-digits-with-characters](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
