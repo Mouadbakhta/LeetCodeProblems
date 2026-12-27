@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0263-ugly-number) |
 | [0342-power-of-four](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/0342-power-of-four) |
 | [1486-xor-operation-in-an-array](https://github.com/Mouadbakhta/LeetCodeProblems/tree/master/1486-xor-operation-in-an-array) |
 ## Matrix
